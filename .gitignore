@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+crackenv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Ultralytics folder (exclude to avoid GitHub issues)
+ultralytics/
+
+# PyTorch/YOLO pretrained weights (can be downloaded)
+*.pt
+
+# But keep our trained models
+!models/crack_detector_v8m4/weights/best.pt
+!models/crack_detector_v8m4/weights/last.pt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Old training outputs (if any)
+runs/
+training_results/
+exp*/
+weights/
+
+# Exclude temporary model training folders except our main model
+models/crack_detector_v8/
+models/*/
+!models/crack_detector_v8m4/
+
+# Temporary visualization folders
+visualized_labels/
+
+# Data
+dataset/
+data/images/
+
+# Logs
+*.log
+
+
+# Research-v2: explicit experiment runner allowlist
+!/experiments/
+/experiments/**
+!/experiments/cross_series/
+!/experiments/cross_series/run_nested.py
+!/experiments/calibration/
+!/experiments/calibration/run_calibration.py
+!/experiments/statistical_robustness/
+!/experiments/statistical_robustness/run_bootstrap.py
+
+# Research-v2: resolution runner
+!/experiments/resolution_robustness/
+!/experiments/resolution_robustness/run_resolution.py
+
+# Research-v2: integration component runner
+!/experiments/detector_integration/
+!/experiments/detector_integration/run_components.py

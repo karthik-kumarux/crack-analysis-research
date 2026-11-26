@@ -1,0 +1,29 @@
+{
+    "model": "YOLOv8n",
+    "experiment": "Development baseline",
+    "completed_epochs": 50,
+    "best_recorded_epoch_by_map50_95": 46,
+    "evaluation_split": "validation",
+    "validation_images": 443,
+    "crack_instances": 402,
+    "background_images": 146,
+    "precision": 0.860859872613089,
+    "recall": 0.6310142429154968,
+    "mAP50": 0.7378190306878768,
+    "mAP50_95": 0.5212371924812309,
+    "speed_ms": {
+        "preprocess": 1.512028729118826,
+        "inference": 4.671288819412866,
+        "loss": 0.0008840361178687586,
+        "postprocess": 1.3463135733618565
+    },
+    "gpu": "Tesla T4",
+    "torch_version": "2.14.1+cu130",
+    "ultralytics_version": "8.4.218",
+    "dataset_sha256": "57068773a837e764fb016086ae1328c001d4d99a740a0acb1cce85fb41b75e87",
+    "model_sha256": "d4ba76c5e8b739bac217b7bf2cab684d7d628a899029af8721573aa24b8ea5a0",
+    "training_interrupted": true,
+    "resumed_from_epoch": 22,
+    "training_history_recovered": true,
+    "test_set_evaluated": false
+}

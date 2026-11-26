@@ -1,0 +1,419 @@
+{
+  "status": "local publication candidates; release review pending",
+  "files": [
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "01_Dataset_Audit/baseline_metrics.csv",
+      "source_sha256": "ea49b1707688b9aa24ac3b9d9a73dddda923e60bf576fb278075df4d3c5b93fe",
+      "destination": "results/measurement/01_Dataset_Audit/baseline_metrics.csv",
+      "destination_sha256": "ea49b1707688b9aa24ac3b9d9a73dddda923e60bf576fb278075df4d3c5b93fe",
+      "destination_bytes": 326,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "01_Dataset_Audit/series_metrics.csv",
+      "source_sha256": "0342fa4e76d6d89791375f1b038bc6755383d52a1fdb4f051d34b8f08968e32d",
+      "destination": "results/measurement/01_Dataset_Audit/series_metrics.csv",
+      "destination_sha256": "0342fa4e76d6d89791375f1b038bc6755383d52a1fdb4f051d34b8f08968e32d",
+      "destination_bytes": 850,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "01_Dataset_Audit/stage_summary.csv",
+      "source_sha256": "1962c0bcbc1b8e95f14c9096580e900103cf12de624aa073be8bf4b5673160d9",
+      "destination": "results/measurement/01_Dataset_Audit/stage_summary.csv",
+      "destination_sha256": "1962c0bcbc1b8e95f14c9096580e900103cf12de624aa073be8bf4b5673160d9",
+      "destination_bytes": 522,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "01_Dataset_Audit/tolerance_results.csv",
+      "source_sha256": "5819088009c473ecee49cb4f610aad560875757b3b53a5fedef64b5cf07f71c8",
+      "destination": "results/measurement/01_Dataset_Audit/tolerance_results.csv",
+      "destination_sha256": "5819088009c473ecee49cb4f610aad560875757b3b53a5fedef64b5cf07f71c8",
+      "destination_bytes": 399,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "01_Dataset_Audit/zero_tolerance_results.csv",
+      "source_sha256": "af3727c656571b338e97c06ea7fd62209905bf3685202118f945256142a5f42c",
+      "destination": "results/measurement/01_Dataset_Audit/zero_tolerance_results.csv",
+      "destination_sha256": "af3727c656571b338e97c06ea7fd62209905bf3685202118f945256142a5f42c",
+      "destination_bytes": 375,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "03_Reliability_Analysis/cross_method_reliability.csv",
+      "source_sha256": "3b0fa4e8c356f7395237b22a8b65bf7f28fe452aa78d3545b0221af03d3dfefa",
+      "destination": "results/measurement/03_Reliability_Analysis/cross_method_reliability.csv",
+      "destination_sha256": "3b0fa4e8c356f7395237b22a8b65bf7f28fe452aa78d3545b0221af03d3dfefa",
+      "destination_bytes": 1811,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "03_Reliability_Analysis/feature_correlations.csv",
+      "source_sha256": "7569714e37d0dfa6753ecf3b4f6b0f05fc77606e40902c6f33477c9f3e840ea3",
+      "destination": "results/measurement/03_Reliability_Analysis/feature_correlations.csv",
+      "destination_sha256": "7569714e37d0dfa6753ecf3b4f6b0f05fc77606e40902c6f33477c9f3e840ea3",
+      "destination_bytes": 399,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "03_Reliability_Analysis/measurement_comparison.csv",
+      "source_sha256": "51208871fa45666e3dcf12b31f63ca749143a9509183794eff83a370ebfb0a85",
+      "destination": "results/measurement/03_Reliability_Analysis/measurement_comparison.csv",
+      "destination_sha256": "51208871fa45666e3dcf12b31f63ca749143a9509183794eff83a370ebfb0a85",
+      "destination_bytes": 632,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "03_Reliability_Analysis/series_reliability.csv",
+      "source_sha256": "9757bc4ca597fd55059081c126c756ce70f4d4a05fcd2545537b1070f325af97",
+      "destination": "results/measurement/03_Reliability_Analysis/series_reliability.csv",
+      "destination_sha256": "9757bc4ca597fd55059081c126c756ce70f4d4a05fcd2545537b1070f325af97",
+      "destination_bytes": 1751,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "03_Reliability_Analysis/width_error_diagnostics.csv",
+      "source_sha256": "648b0de230815120f06a2ff42278001a441640f9064f3b98e89c43462145ab12",
+      "destination": "results/measurement/03_Reliability_Analysis/width_error_diagnostics.csv",
+      "destination_sha256": "648b0de230815120f06a2ff42278001a441640f9064f3b98e89c43462145ab12",
+      "destination_bytes": 815,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "04_Revised_Measurement/m2_selective_results.csv",
+      "source_sha256": "6b5a06efa49b81d581a7c5cbd557bb41d3455f93a713ad4ab902707ce02772dc",
+      "destination": "results/measurement/04_Revised_Measurement/m2_selective_results.csv",
+      "destination_sha256": "6b5a06efa49b81d581a7c5cbd557bb41d3455f93a713ad4ab902707ce02772dc",
+      "destination_bytes": 1753,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "04_Revised_Measurement/m3_series_results.csv",
+      "source_sha256": "aa3a37be365181549f19f070cf4ae3c4daaeb676cc4983d0c1bc3b1bc03345b5",
+      "destination": "results/measurement/04_Revised_Measurement/m3_series_results.csv",
+      "destination_sha256": "aa3a37be365181549f19f070cf4ae3c4daaeb676cc4983d0c1bc3b1bc03345b5",
+      "destination_bytes": 610,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "05_Reliability_Experiments/aurc_macro_results.csv",
+      "source_sha256": "bb4d08b9129ded00c1e6235a22cce700c187847a93070b1322bce91f6d54e0ed",
+      "destination": "results/measurement/05_Reliability_Experiments/aurc_macro_results.csv",
+      "destination_sha256": "bb4d08b9129ded00c1e6235a22cce700c187847a93070b1322bce91f6d54e0ed",
+      "destination_bytes": 283,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "05_Reliability_Experiments/aurc_results.csv",
+      "source_sha256": "d9f5854f615d1eaa6852d9fcf25f1dd575d4b50443421fe4124d3e94bf74315c",
+      "destination": "results/measurement/05_Reliability_Experiments/aurc_results.csv",
+      "destination_sha256": "d9f5854f615d1eaa6852d9fcf25f1dd575d4b50443421fe4124d3e94bf74315c",
+      "destination_bytes": 1349,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "05_Reliability_Experiments/experiment_config.json",
+      "source_sha256": "ed9cfbbb46c169c1f3e7a0c2372352778ef6f23d65ec63b464bd86a091a85a1f",
+      "destination": "configs/measurement/experiment_config.json",
+      "destination_sha256": "ed9cfbbb46c169c1f3e7a0c2372352778ef6f23d65ec63b464bd86a091a85a1f",
+      "destination_bytes": 983,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "05_Reliability_Experiments/reliability_cv_metrics.csv",
+      "source_sha256": "142e98f8c4504776babd937b3d5cbe2d7cb02a9ab762535d117642ba3b7e5fe1",
+      "destination": "results/measurement/05_Reliability_Experiments/reliability_cv_metrics.csv",
+      "destination_sha256": "142e98f8c4504776babd937b3d5cbe2d7cb02a9ab762535d117642ba3b7e5fe1",
+      "destination_bytes": 1718,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "05_Reliability_Experiments/reliability_macro_metrics.csv",
+      "source_sha256": "c065e0422a8715595d3f75e8ee46b750793823822b71fac2a0e1d36055820a66",
+      "destination": "results/measurement/05_Reliability_Experiments/reliability_macro_metrics.csv",
+      "destination_sha256": "c065e0422a8715595d3f75e8ee46b750793823822b71fac2a0e1d36055820a66",
+      "destination_bytes": 311,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "05_Reliability_Experiments/risk_coverage_results.csv",
+      "source_sha256": "380ce573fbf78221b98bf4bd2b2aa3b664cedc19eb22a33c1c88315d3fe06512",
+      "destination": "results/measurement/05_Reliability_Experiments/risk_coverage_results.csv",
+      "destination_sha256": "380ce573fbf78221b98bf4bd2b2aa3b664cedc19eb22a33c1c88315d3fe06512",
+      "destination_bytes": 7496,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "06_M3_Specific_Reliability/all_reliability_metrics.csv",
+      "source_sha256": "340ad9c07643d22894cd4e0cf340b16b70a01cf168649482dfd623afb051a761",
+      "destination": "results/measurement/06_M3_Specific_Reliability/all_reliability_metrics.csv",
+      "destination_sha256": "340ad9c07643d22894cd4e0cf340b16b70a01cf168649482dfd623afb051a761",
+      "destination_bytes": 3500,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "06_M3_Specific_Reliability/macro_comparison.csv",
+      "source_sha256": "cea9dafa5857980c890dfd5b1197662000996c9f8c4dcd2c651cb9157d4e4ed2",
+      "destination": "results/measurement/06_M3_Specific_Reliability/macro_comparison.csv",
+      "destination_sha256": "cea9dafa5857980c890dfd5b1197662000996c9f8c4dcd2c651cb9157d4e4ed2",
+      "destination_bytes": 842,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "07_Final_Selective_Framework/calibrated_policy_results.csv",
+      "source_sha256": "bd304ca6ae5e6d03965ffbea1e44f7cdf30cb7e78c728b05baf338498d79fc5f",
+      "destination": "results/measurement/07_Final_Selective_Framework/calibrated_policy_results.csv",
+      "destination_sha256": "bd304ca6ae5e6d03965ffbea1e44f7cdf30cb7e78c728b05baf338498d79fc5f",
+      "destination_bytes": 2317,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "07_Final_Selective_Framework/calibrated_policy_summary.csv",
+      "source_sha256": "375ef8d0beeb181b7237d4697eef051d11076c289e1724b07b1d76f290eb31f1",
+      "destination": "results/measurement/07_Final_Selective_Framework/calibrated_policy_summary.csv",
+      "destination_sha256": "375ef8d0beeb181b7237d4697eef051d11076c289e1724b07b1d76f290eb31f1",
+      "destination_bytes": 487,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "07_Final_Selective_Framework/model_selection.json",
+      "source_sha256": "702072715071d2821e9dc994fe8ba58e05a2634140484376e6dc21412bddf16d",
+      "destination": "configs/measurement/model_selection.json",
+      "destination_sha256": "702072715071d2821e9dc994fe8ba58e05a2634140484376e6dc21412bddf16d",
+      "destination_bytes": 415,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "08_Source_Images/Fold1_Inference_Models/inference_config.json",
+      "source_sha256": "257af6452002a5edae292d0ffe1232e788afeae32c856d7bb2d130c8ef999cb2",
+      "destination": "configs/measurement/inference_config.json",
+      "destination_sha256": "257af6452002a5edae292d0ffe1232e788afeae32c856d7bb2d130c8ef999cb2",
+      "destination_bytes": 722,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "08_Source_Images/cross_series_inference_summary.csv",
+      "source_sha256": "0c746ab3a216b64f31cdcd63a51fcafe931ec56a4ba4c03690051679bba183c6",
+      "destination": "results/measurement/08_Source_Images/cross_series_inference_summary.csv",
+      "destination_sha256": "0c746ab3a216b64f31cdcd63a51fcafe931ec56a4ba4c03690051679bba183c6",
+      "destination_bytes": 571,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "08_Source_Images/sampling_config.json",
+      "source_sha256": "71f74aa2aef4c498195f2c9a84d9b3e856de306934225abb730aacbbc53af6c3",
+      "destination": "configs/measurement/sampling_config.json",
+      "destination_sha256": "71f74aa2aef4c498195f2c9a84d9b3e856de306934225abb730aacbbc53af6c3",
+      "destination_bytes": 224,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "10_Detector_Integration/integrated_geometry_summary.csv",
+      "source_sha256": "5161ae07e6a364cd0c58bf521f405873a4cbaf473f1edeeb20bacf26b5093016",
+      "destination": "results/measurement/10_Detector_Integration/integrated_geometry_summary.csv",
+      "destination_sha256": "5161ae07e6a364cd0c58bf521f405873a4cbaf473f1edeeb20bacf26b5093016",
+      "destination_bytes": 344,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "10_Detector_Integration/integrated_prototype_audit.json",
+      "source_sha256": "5eac1aca2dd727434d912c196531273e97dbc4343e91d8aff62e00532da07f42",
+      "destination": "results/measurement/10_Detector_Integration/integrated_prototype_audit.json",
+      "destination_sha256": "5eac1aca2dd727434d912c196531273e97dbc4343e91d8aff62e00532da07f42",
+      "destination_bytes": 1449,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "11_Detection_Test_Evaluation/evaluation_dataset_audit.csv",
+      "source_sha256": "493351173ba2897010923561f61c4373645a5167373d57f124c332554d422556",
+      "destination": "results/measurement/11_Detection_Test_Evaluation/evaluation_dataset_audit.csv",
+      "destination_sha256": "493351173ba2897010923561f61c4373645a5167373d57f124c332554d422556",
+      "destination_bytes": 151,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "11_Detection_Test_Evaluation/final_detector_test_report.json",
+      "source_sha256": "f9e02bd165fc76f3b9a7b71f195c90fe38f480305153443f6115a7c9ee25d2ae",
+      "destination": "results/measurement/11_Detection_Test_Evaluation/final_detector_test_report.json",
+      "destination_sha256": "2a7cb25fa9fa37dfd4f98085d554a14d311674a054d10a11eccbc71663b1908b",
+      "destination_bytes": 941,
+      "action": "removed two environment-specific path fields"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "11_Detection_Test_Evaluation/validation_test_comparison.csv",
+      "source_sha256": "b25497fac8eb568d26b465c33e2f8dd5f1f0a5845cad1ad77f44a72e569a1b14",
+      "destination": "results/measurement/11_Detection_Test_Evaluation/validation_test_comparison.csv",
+      "destination_sha256": "b25497fac8eb568d26b465c33e2f8dd5f1f0a5845cad1ad77f44a72e569a1b14",
+      "destination_bytes": 402,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "12_Statistical_Robustness/bootstrap_configuration.json",
+      "source_sha256": "3a3091abcc94cf3da99af1a8f690982ebbd9346107c27823ae8b7307ed6ac489",
+      "destination": "configs/measurement/bootstrap_configuration.json",
+      "destination_sha256": "3a3091abcc94cf3da99af1a8f690982ebbd9346107c27823ae8b7307ed6ac489",
+      "destination_bytes": 722,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "12_Statistical_Robustness/bootstrap_sensitivity_comparison.csv",
+      "source_sha256": "215709639c63e477c2f315bda2bacf5bbb009f5458a1ba87e96412c729d57e52",
+      "destination": "results/measurement/12_Statistical_Robustness/bootstrap_sensitivity_comparison.csv",
+      "destination_sha256": "215709639c63e477c2f315bda2bacf5bbb009f5458a1ba87e96412c729d57e52",
+      "destination_bytes": 3311,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "12_Statistical_Robustness/cluster_bootstrap_summary.csv",
+      "source_sha256": "a73a23b49f9216720e12cd0f31ab5e2a0c9a6cb6d5e0baa37103d8db244d0fba",
+      "destination": "results/measurement/12_Statistical_Robustness/cluster_bootstrap_summary.csv",
+      "destination_sha256": "a73a23b49f9216720e12cd0f31ab5e2a0c9a6cb6d5e0baa37103d8db244d0fba",
+      "destination_bytes": 1378,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "12_Statistical_Robustness/image_cluster_bootstrap_summary.csv",
+      "source_sha256": "b8b2937fc73ecf2e94f497219b24115a0fe75e3be6d3adc45652b2a881a7d1f9",
+      "destination": "results/measurement/12_Statistical_Robustness/image_cluster_bootstrap_summary.csv",
+      "destination_sha256": "b8b2937fc73ecf2e94f497219b24115a0fe75e3be6d3adc45652b2a881a7d1f9",
+      "destination_bytes": 1374,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "14_Resolution_Robustness/degradation_validation.csv",
+      "source_sha256": "6716a14d5bbc47a62b94b2fb58e0eec0cb6ab013b12cfac102dcd65c6439f9b0",
+      "destination": "results/measurement/14_Resolution_Robustness/degradation_validation.csv",
+      "destination_sha256": "6716a14d5bbc47a62b94b2fb58e0eec0cb6ab013b12cfac102dcd65c6439f9b0",
+      "destination_bytes": 680,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "14_Resolution_Robustness/memory_layout_audit.csv",
+      "source_sha256": "7d27b78e4b93ac51a0c6ad52d98eaac5b0f4c5c0f6acd6515b7f0da68ba5af9d",
+      "destination": "results/measurement/14_Resolution_Robustness/memory_layout_audit.csv",
+      "destination_sha256": "7d27b78e4b93ac51a0c6ad52d98eaac5b0f4c5c0f6acd6515b7f0da68ba5af9d",
+      "destination_bytes": 259,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "14_Resolution_Robustness/reproducibility_config.json",
+      "source_sha256": "dd6b80870974a2c006145352124b0fc7824cd066bbbf43d776f65e2500425fbd",
+      "destination": "configs/measurement/reproducibility_config.json",
+      "destination_sha256": "dd6b80870974a2c006145352124b0fc7824cd066bbbf43d776f65e2500425fbd",
+      "destination_bytes": 290,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "14_Resolution_Robustness/resolution_baseline_comparison.csv",
+      "source_sha256": "cf8e54149ab413e9335799acdf7b57bc990d7c23fc0a8ff5c5d7627c29938ff5",
+      "destination": "results/measurement/14_Resolution_Robustness/resolution_baseline_comparison.csv",
+      "destination_sha256": "cf8e54149ab413e9335799acdf7b57bc990d7c23fc0a8ff5c5d7627c29938ff5",
+      "destination_bytes": 261,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "14_Resolution_Robustness/resolution_configuration_results.csv",
+      "source_sha256": "eeb128bb5b5a3912ff5a49cf691efb72ccbe935b03ab9c70d1b245c0435429c1",
+      "destination": "results/measurement/14_Resolution_Robustness/resolution_configuration_results.csv",
+      "destination_sha256": "eeb128bb5b5a3912ff5a49cf691efb72ccbe935b03ab9c70d1b245c0435429c1",
+      "destination_bytes": 4164,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "14_Resolution_Robustness/resolution_experiment_config.json",
+      "source_sha256": "bd4bc41201632d0bc4239e16bd1b75cd7ab6e405e72db2d85fb30fab0b52e92e",
+      "destination": "configs/measurement/resolution_experiment_config.json",
+      "destination_sha256": "bd4bc41201632d0bc4239e16bd1b75cd7ab6e405e72db2d85fb30fab0b52e92e",
+      "destination_bytes": 647,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "14_Resolution_Robustness/resolution_factor_summary.csv",
+      "source_sha256": "2f3b314297588282e5e26f15cbb45abc2c1d2d22eedc6f74a28deb43795bc9ad",
+      "destination": "results/measurement/14_Resolution_Robustness/resolution_factor_summary.csv",
+      "destination_sha256": "2f3b314297588282e5e26f15cbb45abc2c1d2d22eedc6f74a28deb43795bc9ad",
+      "destination_bytes": 1569,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "14_Resolution_Robustness/resolution_series_results.csv",
+      "source_sha256": "d289638378811e7127880f19a00f8b5b68e9182d7ecbf163f277d84af852c1d7",
+      "destination": "results/measurement/14_Resolution_Robustness/resolution_series_results.csv",
+      "destination_sha256": "d289638378811e7127880f19a00f8b5b68e9182d7ecbf163f277d84af852c1d7",
+      "destination_bytes": 16869,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Measurement_Research",
+      "source_relative_path": "14_Resolution_Robustness/stored_feature_replay_audit.csv",
+      "source_sha256": "fb95a85d01dea3a407756bd100e64ad0d75ecb449df81ef740305b6cacc8824e",
+      "destination": "results/measurement/14_Resolution_Robustness/stored_feature_replay_audit.csv",
+      "destination_sha256": "fb95a85d01dea3a407756bd100e64ad0d75ecb449df81ef740305b6cacc8824e",
+      "destination_bytes": 192,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Detection_Baseline",
+      "source_relative_path": "final_baseline_report.json",
+      "source_sha256": "ba946e57f369242b871ab3aba9e518c02fc51a41bba145be1a9b02515b46c0c1",
+      "destination": "results/detection/final_baseline_report.json",
+      "destination_sha256": "ba946e57f369242b871ab3aba9e518c02fc51a41bba145be1a9b02515b46c0c1",
+      "destination_bytes": 1004,
+      "action": "byte_identical"
+    },
+    {
+      "source_scope": "Detection_Baseline",
+      "source_relative_path": "recovered_results.csv",
+      "source_sha256": "565b586d78415196915e2b9344b4a35fb71dee026784a22553d7800fc3d91f3c",
+      "destination": "results/detection/recovered_results.csv",
+      "destination_sha256": "565b586d78415196915e2b9344b4a35fb71dee026784a22553d7800fc3d91f3c",
+      "destination_bytes": 6139,
+      "action": "byte_identical"
+    }
+  ]
+}

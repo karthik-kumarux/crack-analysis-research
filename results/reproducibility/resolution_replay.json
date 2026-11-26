@@ -1,0 +1,487 @@
+{
+  "original_audit_sha256": "8002cd8580ed19cac3daee9926ea4b94a9633e1ef2293b055cfd05a2af8cbd58",
+  "audit": {
+    "status": "PASSED",
+    "models_refitted": false,
+    "environment": {
+      "python": "3.11.8",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.6.1",
+      "joblib": "1.5.1",
+      "threadpoolctl": "3.6.0"
+    },
+    "configurations": [
+      {
+        "configuration": "factor_01_phase_00",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16611,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_02_phase_00",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16589,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_02_phase_25",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16608,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_02_phase_50",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16620,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_02_phase_75",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16598,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_05_phase_00",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16578,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_05_phase_25",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16611,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_05_phase_50",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16657,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_05_phase_75",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16603,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_10_phase_00",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16611,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_10_phase_25",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16671,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_10_phase_50",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16624,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_10_phase_75",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16681,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_15_phase_00",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16716,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_15_phase_25",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16651,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_15_phase_50",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16709,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_15_phase_75",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16654,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_20_phase_00",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16710,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_20_phase_25",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16774,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_20_phase_50",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16733,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      },
+      {
+        "configuration": "factor_20_phase_75",
+        "width": {
+          "values": 19098,
+          "exact_matches": 19098,
+          "max_absolute_difference": 0.0,
+          "mismatches_above_atol": 0,
+          "atol": 1e-06,
+          "passed": true
+        },
+        "risk": {
+          "values": 19098,
+          "exact_matches": 16634,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "mismatches_above_atol": 0,
+          "atol": 1e-07,
+          "passed": true
+        },
+        "failure_status_changes": 0,
+        "passed": true
+      }
+    ],
+    "tables": {
+      "resolution_configuration_results.csv": {
+        "values": 273,
+        "exact_matches": 273,
+        "max_absolute_difference": 0.0,
+        "mismatches_above_atol": 0,
+        "atol": 1e-09,
+        "passed": true
+      },
+      "resolution_series_results.csv": {
+        "values": 1092,
+        "exact_matches": 1092,
+        "max_absolute_difference": 0.0,
+        "mismatches_above_atol": 0,
+        "atol": 1e-09,
+        "passed": true
+      },
+      "resolution_factor_summary.csv": {
+        "values": 90,
+        "exact_matches": 90,
+        "max_absolute_difference": 0.0,
+        "mismatches_above_atol": 0,
+        "atol": 1e-09,
+        "passed": true
+      }
+    },
+    "profile_evaluations": 401058
+  }
+}

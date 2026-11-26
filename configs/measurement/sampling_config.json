@@ -1,0 +1,10 @@
+{
+    "endpoint_mode": "Subpixel",
+    "offset_x": -0.5,
+    "offset_y": -0.5,
+    "sampling": "Nearest",
+    "colour_conversion": "Arithmetic RGB",
+    "decimal_places": 2,
+    "samples": 501,
+    "orientation": "Forward"
+}

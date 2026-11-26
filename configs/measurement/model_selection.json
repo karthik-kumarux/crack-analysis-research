@@ -1,0 +1,12 @@
+{
+    "width_estimator": "M3",
+    "primary_reliability_model": "R3_Ordinary",
+    "secondary_variant": "R6_M3_Combined",
+    "required_improvement_pct": 5.0,
+    "observed_improvement_pct": 1.7367655551021477,
+    "perturbation_extension_retained": false,
+    "tolerance_um": 50,
+    "target_failure_rate": 0.05,
+    "minimum_calibration_coverage": 0.2,
+    "evaluation_status": "Exploratory internal validation"
+}

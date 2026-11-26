@@ -1,0 +1,29 @@
+{
+    "Factors": [
+        1,
+        2,
+        5,
+        10,
+        15,
+        20
+    ],
+    "Degraded_Grid_Phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75
+    ],
+    "Configurations": 21,
+    "Unique_Profiles": 19098,
+    "Total_Profile_Evaluations": 401058,
+    "Pixel_Integration": "Piecewise-constant area averaging",
+    "Interpolation": "Linear",
+    "Boundary_Handling": "Constant extension",
+    "Dtype": "float64",
+    "Memory_Order": "F",
+    "Error_Tolerance_um": 50,
+    "Models_Retrained": false,
+    "Models_Modified": false,
+    "Reference_Widths_Modified": false,
+    "Independent_External_Validation": false
+}

@@ -1,0 +1,28 @@
+{
+    "Iterations": 1000,
+    "Seed": 42,
+    "Tolerance_um": 50.0,
+    "Resampling_Unit": [
+        "Series",
+        "Image",
+        "Gridline"
+    ],
+    "Locations_Per_Series": {
+        "CMd_0.23_20mths": 974,
+        "CMd_0.23_2mths": 656,
+        "CMd_0.28_20mths": 382,
+        "CMd_0.28_2mths": 1171
+    },
+    "Profiles_Per_Series": {
+        "CMd_0.23_20mths": 5844,
+        "CMd_0.23_2mths": 3936,
+        "CMd_0.28_20mths": 2292,
+        "CMd_0.28_2mths": 7026
+    },
+    "Stages_Per_Location": 6,
+    "Stratified_By_Series": true,
+    "Model_Refitted": false,
+    "Physical_Specimen_Independence_Verified": false,
+    "Independent_External_Validation": false,
+    "Interval_Method": "Percentile bootstrap"
+}

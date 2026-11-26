@@ -1,0 +1,7 @@
+# Calibration transfer
+
+Orchestration adapted from Notebook 06 (1-based cells 51–52), using the unchanged threshold rule from cell 50. The 12 ordered rotations use two training series, one calibration series and one test series. Inner cross-fitted widths are restored to the original development row order before R3 training, unlike the concatenated inner record ordering in the primary nested experiment. The test series does not influence threshold selection. Threshold selection uses complete ties, a 5% empirical failure target, a 20% minimum calibration coverage, and -1 for complete abstention. Failure means absolute width error > 50 µm, an experimental tolerance rather than a structural safety criterion. Risk scores are not calibrated probabilities. Missing risk/MAE for an empty accepted set must remain missing, not zero.
+
+The CLI is an optional CPU refit; it is not required for installation or synthetic tests. Supply the original verified dataset, canonical baseline CSV, original calibration results CSV, and a new output directory outside the repository. It reports differences without replacing historical evidence. Full refit equivalence is not established. The original experiment was exploratory internal evaluation; 5/12 rotations met the target, 6/12 exceeded it, and 1/12 abstained. These counts are descriptive, not a transfer guarantee.
+
+Run synthetic tests with `python -m unittest discover -s tests -v` from the repository root.

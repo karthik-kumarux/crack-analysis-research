@@ -1,0 +1,79 @@
+{
+  "status": "PASSED",
+  "fresh_yolo_inference": false,
+  "full_strip_resampling": false,
+  "physical_accuracy_validated": false,
+  "models_refitted": false,
+  "checks": {
+    "global_nms": {
+      "passed": true
+    },
+    "patch_01_segmentation": {
+      "passed": true
+    },
+    "patch_02_segmentation": {
+      "passed": true
+    },
+    "patch_03_segmentation": {
+      "passed": true
+    },
+    "patch_04_segmentation": {
+      "passed": true
+    },
+    "patch_05_segmentation": {
+      "passed": true
+    },
+    "patch_06_segmentation": {
+      "passed": true
+    },
+    "patch_07_segmentation": {
+      "passed": true
+    },
+    "patch_08_segmentation": {
+      "passed": true
+    },
+    "patch_09_segmentation": {
+      "passed": true
+    },
+    "patch_10_segmentation": {
+      "passed": true
+    },
+    "patch_11_segmentation": {
+      "passed": true
+    },
+    "patch_12_segmentation": {
+      "passed": true
+    },
+    "component_table": {
+      "passed": true
+    },
+    "segmentation_summary": {
+      "passed": true
+    },
+    "geometry_candidates": {
+      "passed": true
+    },
+    "geometry_summary": {
+      "passed": true
+    },
+    "roi_selection_from_replayed_geometry": {
+      "passed": true
+    },
+    "roi_selection_from_archived_geometry": {
+      "passed": true
+    },
+    "saved_profile_widths": {
+      "passed": true
+    },
+    "saved_profile_risk_scores": {
+      "passed": true
+    }
+  },
+  "regions": 12,
+  "candidates": 13226,
+  "geometry_passed": 1055,
+  "selected_rois": 10,
+  "profiles_replayed": 10,
+  "max_width_difference": 0.0,
+  "max_risk_difference": 1.734723475976807e-18
+}

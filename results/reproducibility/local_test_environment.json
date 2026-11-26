@@ -1,0 +1,18 @@
+{
+  "environment": {
+    "python": "3.11.8",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.4.4",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.6.1",
+      "joblib": "1.5.1",
+      "threadpoolctl": "3.6.0",
+      "scikit-image": "0.25.2"
+    }
+  },
+  "unit_tests_passed": 19,
+  "integration_audit_sha256": "d1da10c20e963109a0be0492e6023ce25e07a5fe00c2d183874937371c4d0a3b",
+  "public_release_approved": false
+}

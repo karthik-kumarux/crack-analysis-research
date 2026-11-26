@@ -1,0 +1,5 @@
+# Primary nested evaluation
+
+The primary M3/R3 orchestration is adapted from Notebook 06 cells 35, 38 and 39; its model factories and feature builder are extracted separately. This implementation preserves the inner leave-one-series-out record concatenation order and uses only development-series cross-fitted errors to fit R3. Outer references are reserved for evaluation in that fold. This is exploratory internal evaluation, not independent external validation. The four observed series informed model selection. The 50 µm threshold is an experimental error tolerance, not a structural safety criterion.
+
+This module implements only M3/R3, not R1/R2/R4/R5/R6 or calibration rotations. Synthetic tests use stub estimators to check orchestration and group isolation, not numerical refit reproducibility. The optional `experiments/cross_series/run_nested.py` performs CPU refitting, requiring the verified original CSV and canonical baseline CSV; use a new external output directory. Frozen-model replay is a separate experiment and no full refit is required for the current installation step.

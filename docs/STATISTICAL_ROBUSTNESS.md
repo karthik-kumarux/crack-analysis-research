@@ -1,0 +1,5 @@
+# Statistical robustness
+
+Adapted from Notebook 06, cells 104–105 (one-based). Fixed out-of-fold predictions are resampled within each series. Location clusters retain all six stages, and image clusters retain all locations and stages. Each experiment uses its own RNG seeded with 42 and 1,000 replicates. Series sizes from the original sample provide fixed weights for pooled MAE and failure rate; AUROC is macro-averaged, with undefined single-class draws left missing. Intervals are percentile bootstrap intervals conditional on the observed four series and fixed models; physical specimen independence is not established. Image-level intervals are primary.
+
+Run `experiments/statistical_robustness/run_bootstrap.py --root <research workspace> --output-dir <new directory under Local_Research_Audit>` to compare original stored predictions and bootstrap evidence without any model refitting. The replay uses a diagnostic absolute comparison tolerance of 1e-9 (not a claim of bitwise equality). No original evidence is overwritten.

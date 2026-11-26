@@ -1,0 +1,29 @@
+{
+  "Checkpoint_SHA256": "d4ba76c5e8b739bac217b7bf2cab684d7d628a899029af8721573aa24b8ea5a0",
+  "Dataset_SHA256": "57068773a837e764fb016086ae1328c001d4d99a740a0acb1cce85fb41b75e87",
+  "Evaluation_Split": "test",
+  "Test_Images": 445,
+  "Positive_Images": 298,
+  "Background_Images": 147,
+  "Ground_Truth_Boxes": 358,
+  "Ultralytics_Version": "8.4.218",
+  "PyTorch_Version": "2.14.1+cpu",
+  "Device": "CPU",
+  "Image_Size": 640,
+  "Batch_Size": 16,
+  "Confidence_Threshold": 0.001,
+  "NMS_IoU_Threshold": 0.7,
+  "Precision": 0.8256262518668513,
+  "Recall": 0.7653631284916201,
+  "mAP50": 0.814583106826394,
+  "mAP50_95": 0.5918668092700539,
+  "Speed_ms_per_image": {
+    "preprocess": 5.86615020448958,
+    "inference": 238.2614295505621,
+    "loss": 0.00012180223850745269,
+    "postprocess": 0.5470323528110322
+  },
+  "Total_Evaluation_Time_seconds": 115.28262776600059,
+  "Test_Set_Modified": false,
+  "Test_Set_Used_For_Training": false
+}

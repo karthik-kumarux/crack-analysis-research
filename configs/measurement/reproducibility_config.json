@@ -1,0 +1,10 @@
+{
+    "Selected_Memory_Order": "F",
+    "Dtype": "float64",
+    "Stored_Feature_Replay_Exact": true,
+    "Strict_Width_Replay_Passed": true,
+    "Strict_Risk_Replay_Passed": true,
+    "Failure_Status_Changes": 0,
+    "Historical_Predictions_Modified": false,
+    "Models_Retrained": false
+}

@@ -1,0 +1,9 @@
+# Direct dependencies observed in the passing local research suite.
+# Not a transitive lock; detector training dependencies are separate.
+numpy==2.4.4
+pandas==2.3.3
+scipy==1.17.0
+scikit-learn==1.6.1
+joblib==1.5.1
+threadpoolctl==3.6.0
+scikit-image==0.25.2

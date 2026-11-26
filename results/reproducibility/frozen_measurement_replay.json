@@ -1,0 +1,218 @@
+{
+  "run_id": "20261126T053223_202602Z",
+  "status": "TOLERANCE_REPLAY_PASSED",
+  "environment": {
+    "python": "3.11.8",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.4",
+    "pandas": "2.3.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.5.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "feature_reconstruction": {
+    "values": 2043486,
+    "exact_matches": 2043486,
+    "mismatches_above_atol": 0,
+    "max_absolute_difference": 0.0,
+    "atol": 1e-10,
+    "exact_rows": 19098
+  },
+  "stored_feature_replay": {
+    "width": {
+      "values": 19098,
+      "exact_matches": 19098,
+      "mismatches_above_atol": 0,
+      "max_absolute_difference": 0.0,
+      "atol": 1e-06
+    },
+    "risk": {
+      "values": 19098,
+      "exact_matches": 16611,
+      "mismatches_above_atol": 0,
+      "max_absolute_difference": 2.220446049250313e-16,
+      "atol": 1e-07
+    },
+    "failure_status_changes": 0,
+    "per_fold": {
+      "1": {
+        "width": {
+          "values": 5844,
+          "exact_matches": 5844,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 0.0,
+          "atol": 1e-06
+        },
+        "risk": {
+          "values": 5844,
+          "exact_matches": 5032,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 1.1102230246251565e-16,
+          "atol": 1e-07
+        }
+      },
+      "2": {
+        "width": {
+          "values": 3936,
+          "exact_matches": 3936,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 0.0,
+          "atol": 1e-06
+        },
+        "risk": {
+          "values": 3936,
+          "exact_matches": 3411,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "atol": 1e-07
+        }
+      },
+      "3": {
+        "width": {
+          "values": 2292,
+          "exact_matches": 2292,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 0.0,
+          "atol": 1e-06
+        },
+        "risk": {
+          "values": 2292,
+          "exact_matches": 2079,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "atol": 1e-07
+        }
+      },
+      "4": {
+        "width": {
+          "values": 7026,
+          "exact_matches": 7026,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 0.0,
+          "atol": 1e-06
+        },
+        "risk": {
+          "values": 7026,
+          "exact_matches": 6089,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 1.1102230246251565e-16,
+          "atol": 1e-07
+        }
+      }
+    },
+    "metrics": {
+      "MAE_um": 17.250020373234534,
+      "RMSE_um": 35.03764425131236,
+      "Bias_um": -3.2774824166092014,
+      "P95_Absolute_Error_um": 67.99683048906505,
+      "Failure_Rate_pct": 8.283589904702064,
+      "Within_50um_pct": 91.71641009529795,
+      "Macro_AUROC": 0.8795474915111114,
+      "Macro_AP": 0.46276443177661186,
+      "Valid_AUC_Folds": 4.0
+    },
+    "strict_pass": true,
+    "exact_predictions": false
+  },
+  "reconstructed_feature_replay": {
+    "width": {
+      "values": 19098,
+      "exact_matches": 19098,
+      "mismatches_above_atol": 0,
+      "max_absolute_difference": 0.0,
+      "atol": 1e-06
+    },
+    "risk": {
+      "values": 19098,
+      "exact_matches": 16611,
+      "mismatches_above_atol": 0,
+      "max_absolute_difference": 2.220446049250313e-16,
+      "atol": 1e-07
+    },
+    "failure_status_changes": 0,
+    "per_fold": {
+      "1": {
+        "width": {
+          "values": 5844,
+          "exact_matches": 5844,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 0.0,
+          "atol": 1e-06
+        },
+        "risk": {
+          "values": 5844,
+          "exact_matches": 5032,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 1.1102230246251565e-16,
+          "atol": 1e-07
+        }
+      },
+      "2": {
+        "width": {
+          "values": 3936,
+          "exact_matches": 3936,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 0.0,
+          "atol": 1e-06
+        },
+        "risk": {
+          "values": 3936,
+          "exact_matches": 3411,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "atol": 1e-07
+        }
+      },
+      "3": {
+        "width": {
+          "values": 2292,
+          "exact_matches": 2292,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 0.0,
+          "atol": 1e-06
+        },
+        "risk": {
+          "values": 2292,
+          "exact_matches": 2079,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 2.220446049250313e-16,
+          "atol": 1e-07
+        }
+      },
+      "4": {
+        "width": {
+          "values": 7026,
+          "exact_matches": 7026,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 0.0,
+          "atol": 1e-06
+        },
+        "risk": {
+          "values": 7026,
+          "exact_matches": 6089,
+          "mismatches_above_atol": 0,
+          "max_absolute_difference": 1.1102230246251565e-16,
+          "atol": 1e-07
+        }
+      }
+    },
+    "metrics": {
+      "MAE_um": 17.250020373234534,
+      "RMSE_um": 35.03764425131236,
+      "Bias_um": -3.2774824166092014,
+      "P95_Absolute_Error_um": 67.99683048906505,
+      "Failure_Rate_pct": 8.283589904702064,
+      "Within_50um_pct": 91.71641009529795,
+      "Macro_AUROC": 0.8795474915111114,
+      "Macro_AP": 0.46276443177661186,
+      "Valid_AUC_Folds": 4.0
+    },
+    "strict_pass": true,
+    "exact_predictions": false
+  },
+  "models_retrained": false,
+  "original_audit_sha256": "a00a0fa0d0e074562ae3e8c02bd2ef69d19ac3ccd9db957a15fe53d04d1a46ba",
+  "publication_approval": false,
+  "scope": "Frozen inference replay only; no refit and no external validation."
+}

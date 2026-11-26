@@ -1,0 +1,164 @@
+{
+  "notebook": "06_measurement_dataset_audit.ipynb",
+  "notebook_sha256": "adf4746552263ccd64d3a3a4f4abdb9beb237df39149ba79720d3f94a1c347a8",
+  "extracted_symbols": [
+    {
+      "destination": "src/crack_research/features.py",
+      "symbol": "PIXEL_SIZE_UM",
+      "cell": 20,
+      "start_line": 4,
+      "end_line": 4,
+      "source_sha256": "9eb81e06ec74d7e2275ed6668c87cbc83e716941464663a2ff9b50b3dc17a048"
+    },
+    {
+      "destination": "src/crack_research/features.py",
+      "symbol": "estimate_width",
+      "cell": 20,
+      "start_line": 6,
+      "end_line": 43,
+      "source_sha256": "c4ac1b0a172b81adad76372d9be6d7a956db8f17d7c3a0d6abd6d5e936f2706e"
+    },
+    {
+      "destination": "src/crack_research/features.py",
+      "symbol": "ALPHAS",
+      "cell": 22,
+      "start_line": 3,
+      "end_line": 3,
+      "source_sha256": "8e4758b901505fd431541fe48d5577c27b25df058613ea41144afd496323bcc2"
+    },
+    {
+      "destination": "src/crack_research/features.py",
+      "symbol": "SIGMAS",
+      "cell": 22,
+      "start_line": 4,
+      "end_line": 4,
+      "source_sha256": "52e25f359143a61dab8f8cd7f8e6531767159a49775d798570f953d59e37607a"
+    },
+    {
+      "destination": "src/crack_research/features.py",
+      "symbol": "PARAMETERS",
+      "cell": 22,
+      "start_line": 6,
+      "end_line": 6,
+      "source_sha256": "ddef377ef383d304e3d180becfe498f5c14d50db68b6f4d3c1621dbdd42d758f"
+    },
+    {
+      "destination": "src/crack_research/features.py",
+      "symbol": "perturbation_analysis",
+      "cell": 22,
+      "start_line": 8,
+      "end_line": 43,
+      "source_sha256": "34d9bd3ea69bf8b911557e003a447cb26acac2b0bfc2a7363384141d6079f9fe"
+    },
+    {
+      "destination": "src/crack_research/features.py",
+      "symbol": "build_width_inputs",
+      "cell": 43,
+      "start_line": 4,
+      "end_line": 34,
+      "source_sha256": "923a7a88f94e52edb602e40447a02d06bcfbea4ceb32091f55a51cf986d08395"
+    },
+    {
+      "destination": "src/crack_research/features.py",
+      "symbol": "generate_perturbations",
+      "cell": 43,
+      "start_line": 44,
+      "end_line": 65,
+      "source_sha256": "75e4757d27235d7b4a918bf56021f15d1c55439f1a57421883f7e0708c522c6b"
+    },
+    {
+      "destination": "src/crack_research/models.py",
+      "symbol": "create_width_model",
+      "cell": 35,
+      "start_line": 5,
+      "end_line": 17,
+      "source_sha256": "d8a221c90a80014cd75e2f88fc68bd43b8a512d9d5995cc89b8f0d206ad68de7"
+    },
+    {
+      "destination": "src/crack_research/models.py",
+      "symbol": "create_reliability_model",
+      "cell": 39,
+      "start_line": 1,
+      "end_line": 11,
+      "source_sha256": "01cc71999eafb0a2350b4c2b0bb4fccb925dbba0fc0f0fe9c2641521e1a60698"
+    },
+    {
+      "destination": "src/crack_research/calibration.py",
+      "symbol": "TARGET_RISK",
+      "cell": 50,
+      "start_line": 1,
+      "end_line": 1,
+      "source_sha256": "422aab6947a548af86f33f51bc8d75bb95eae32260450db0458af0320a8ae279"
+    },
+    {
+      "destination": "src/crack_research/calibration.py",
+      "symbol": "MIN_COVERAGE",
+      "cell": 50,
+      "start_line": 2,
+      "end_line": 2,
+      "source_sha256": "efec4a96c501a63bb9f4ffb2ec1c184b4edcad16abde89065d4c14416fcfbbfd"
+    },
+    {
+      "destination": "src/crack_research/calibration.py",
+      "symbol": "calibrate_threshold",
+      "cell": 50,
+      "start_line": 4,
+      "end_line": 36,
+      "source_sha256": "2d09bd120784114bafbb7b20110b3862f03ee803ec5c3e2cc709426a95fad0ed"
+    },
+    {
+      "destination": "src/crack_research/resolution.py",
+      "symbol": "DEGRADATION_FACTORS",
+      "cell": 115,
+      "start_line": 5,
+      "end_line": 5,
+      "source_sha256": "dfc2a313312f77beaf83cbad0877f50cee0953801ffdf3820156b7c3e724f380"
+    },
+    {
+      "destination": "src/crack_research/resolution.py",
+      "symbol": "SAMPLING_PHASES",
+      "cell": 115,
+      "start_line": 7,
+      "end_line": 7,
+      "source_sha256": "04b77d880448b1e33e60d80d382a115c44dc6a8c8d204dccf480b69ee39a76e3"
+    },
+    {
+      "destination": "src/crack_research/resolution.py",
+      "symbol": "N_SAMPLES",
+      "cell": 115,
+      "start_line": 9,
+      "end_line": 9,
+      "source_sha256": "42878e7fd87febf24709628a9c77359b13a5a31ba1a676e6eb3f30fbc5ebcc1a"
+    },
+    {
+      "destination": "src/crack_research/resolution.py",
+      "symbol": "SCANNER_PIXEL_UM",
+      "cell": 115,
+      "start_line": 11,
+      "end_line": 11,
+      "source_sha256": "9c6a1b593d1b2d61147525cf60fdc68f667c2c4af8224df7b792d99750b9abf4"
+    },
+    {
+      "destination": "src/crack_research/resolution.py",
+      "symbol": "degrade_profiles",
+      "cell": 115,
+      "start_line": 14,
+      "end_line": 163,
+      "source_sha256": "0e225e2588e7097ef476419b64663a41873aa80307565ad69b6dd173e7c64cef"
+    },
+    {
+      "destination": "src/crack_research/metrics.py",
+      "symbol": "evaluate_resolution_predictions",
+      "cell": 116,
+      "start_line": 36,
+      "end_line": 103,
+      "source_sha256": "31b25e27b7eeee39e942bc765b46c23612be4ccdddfbe46883522f84d830efec"
+    }
+  ],
+  "new_glue": [
+    "canonical_width_inputs",
+    "package imports",
+    "synthetic tests"
+  ],
+  "full_experimental_replay_verified": false
+}

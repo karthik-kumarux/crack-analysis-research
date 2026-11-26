@@ -1,0 +1,4 @@
+Split,Images,Label_Files,Positive_Images,Background_Images,Crack_Boxes
+train,4539,4539,3109,1430,4068
+val,443,443,297,146,402
+test,445,445,298,147,358

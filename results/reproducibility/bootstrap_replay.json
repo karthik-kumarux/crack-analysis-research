@@ -1,0 +1,31 @@
+{
+  "original_audit_sha256": "93461ffac2cdab30080a385726fe1f7640082d6cd1904edf98bcf8674a103fcc",
+  "audit": {
+    "models_refitted": false,
+    "prediction_source": "original frozen prediction arrays",
+    "comparison_atol": 1e-09,
+    "comparisons": {
+      "location_summary": {
+        "max_absolute_difference": 0.0,
+        "passed": true
+      },
+      "location_replicates": {
+        "max_absolute_difference": 0.0,
+        "passed": true
+      },
+      "image_summary": {
+        "max_absolute_difference": 0.0,
+        "passed": true
+      },
+      "image_replicates": {
+        "max_absolute_difference": 0.0,
+        "passed": true
+      },
+      "series_weights": {
+        "max_absolute_difference": 0.0,
+        "passed": true
+      }
+    },
+    "status": "PASSED"
+  }
+}

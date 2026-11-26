@@ -1,0 +1,26 @@
+{
+    "evaluation_fold": 1,
+    "held_out_series": "CMd_0.23_20mths",
+    "training_series": [
+        "CMd_0.23_2mths",
+        "CMd_0.28_20mths",
+        "CMd_0.28_2mths"
+    ],
+    "width_input_features": 107,
+    "reliability_input_features": 108,
+    "pixel_size_um": 3.96875,
+    "tolerance_um": 50,
+    "sampling_config": {
+        "endpoint_mode": "Subpixel",
+        "offset_x": -0.5,
+        "offset_y": -0.5,
+        "sampling": "Nearest",
+        "colour_conversion": "Arithmetic RGB",
+        "decimal_places": 2,
+        "samples": 501,
+        "orientation": "Forward"
+    },
+    "sklearn_version": "1.6.1",
+    "acceptance_threshold_calibrated": false,
+    "purpose": "Held-out source-image verification"
+}
